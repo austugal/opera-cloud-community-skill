@@ -20,6 +20,8 @@ procedures.
 [OXI XML sample guidance](docs/oxi-xml-samples.md) ·
 [Australian GST implementation guide](references/australia-fiscal.md)
 
+![How the skill answers a question: ask, scope the product and release, route to the relevant reference, verify against Oracle documentation for the deployed release, then answer with assumptions and version context](assets/skill-flow.svg)
+
 ## Common use cases
 
 - Find release-aware OPERA Cloud, OPERA 5, or OHIP guidance and identify what must be checked
