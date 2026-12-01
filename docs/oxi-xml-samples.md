@@ -23,19 +23,6 @@ The page checked here does not establish a reusable license: "free to download" 
 to redistribute or adapt. Review the site's current terms and license before reuse. This skill links
 to the library only; no sample files or copied XML payloads are bundled here.
 
-## Related OPERA Cloud practice site
-
-[OC Practice](https://opera-cloud-practice.pages.dev/) redirected unauthenticated visitors to an
-access page when checked on 2026-10-15. The page advertises a reference library, Copilot, PIW
-Builder, SAF-T Validator, and IFC8 guides. These are publisher descriptions, not independently
-verified product capabilities or Oracle documentation. The IFC8 material is a research lead only;
-no setup claims are repeated here without confirmation in applicable primary Oracle documentation.
-
-The site's materials are reported as CC BY-NC-SA. The public access page does not expose terms that
-let this repository independently verify the license or its scope. In any event, that license is
-not authorization to import or relicense third-party XML as part of this MIT-licensed skill, and a
-license does not establish Oracle compatibility. No XML payloads are copied or bundled here.
-
 ## Keep XML formats distinct
 
 - **OXI messages** are XML for a specific legacy OPERA Exchange Interface integration. Confirm the
