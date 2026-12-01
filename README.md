@@ -1,3 +1,5 @@
+![OPERA Cloud Skill: version-aware OPERA Cloud, OPERA 5 and OHIP guidance for AI assistants. Unofficial community project, not affiliated with Oracle.](assets/skill-banner.svg)
+
 # opera-cloud-skill
 
 A public, version-aware reference skill for Oracle Hospitality OPERA Cloud, OPERA 5, and the Oracle
@@ -17,11 +19,6 @@ procedures.
 [Coverage and gaps](maintenance/source-release-coverage.md) ·
 [OXI XML sample guidance](docs/oxi-xml-samples.md) ·
 [Australian GST implementation guide](references/australia-fiscal.md)
-
-![An original robot head tracing the hotel facade, then writing OPERA CLOUD SKILL beneath it](assets/robot-roaming.gif)
-
-GitHub renders this local animation as an image: the robot cannot follow page scrolling or move
-beyond the GIF's image bounds.
 
 ## Common use cases
 
