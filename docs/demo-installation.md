@@ -59,8 +59,8 @@ Management**. Check the current guide and tenant UI before enablement.
 ## Install
 
 These instructions install the skill folder, not an application, connector, Oracle product, or
-account-wide integration. Keep `SKILL.md`, `references/`, `subskills/`, and `LICENSE` together
-inside the `opera-cloud` directory. Git is required for the clone commands.
+account-wide integration. Keep `SKILL.md`, `LICENSE`, `references/`, `subskills/`, and `docs/oxi-xml-samples.md`
+under the same `opera-cloud` directory so the root skill can resolve every topic. Git is required for the clone commands.
 
 ### Codex CLI and IDE extension
 
@@ -92,6 +92,9 @@ $target = Join-Path $project ".agents\skills\opera-cloud"
 New-Item -ItemType Directory -Force $target | Out-Null
 Copy-Item .\SKILL.md, .\LICENSE $target
 Copy-Item .\references, .\subskills $target -Recurse
+$docs = Join-Path $target "docs"
+New-Item -ItemType Directory -Force $docs | Out-Null
+Copy-Item .\docs\oxi-xml-samples.md $docs
 ```
 
 ```sh
@@ -100,6 +103,8 @@ target="$project/.agents/skills/opera-cloud"
 mkdir -p "$target"
 cp SKILL.md LICENSE "$target/"
 cp -R references subskills "$target/"
+mkdir -p "$target/docs"
+cp docs/oxi-xml-samples.md "$target/docs/"
 ```
 
 Do not clone this repository into a path that already exists. If you cloned it personally and need
@@ -142,6 +147,9 @@ $target = Join-Path $project ".claude\skills\opera-cloud"
 New-Item -ItemType Directory -Force $target | Out-Null
 Copy-Item .\SKILL.md, .\LICENSE $target
 Copy-Item .\references, .\subskills $target -Recurse
+$docs = Join-Path $target "docs"
+New-Item -ItemType Directory -Force $docs | Out-Null
+Copy-Item .\docs\oxi-xml-samples.md $docs
 ```
 
 ```sh
@@ -150,6 +158,8 @@ target="$project/.claude/skills/opera-cloud"
 mkdir -p "$target"
 cp SKILL.md LICENSE "$target/"
 cp -R references subskills "$target/"
+mkdir -p "$target/docs"
+cp docs/oxi-xml-samples.md "$target/docs/"
 ```
 
 In Claude Code, invoke it as `/opera-cloud` or ask a matching OPERA question.
