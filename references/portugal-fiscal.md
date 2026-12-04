@@ -4,7 +4,7 @@ Reviewed 2026-12-04. This is an original research and validation aid, not the Or
 
 ## Authoritative country source
 
-[Portugal — Oracle Hospitality OPERA Cloud Fiscal Reference Guide](https://iccp.custhelp.com/app/answers/answer_view/a_id/1002413): **DOC2114, document version 58.0, published 13 November 2026**, legacy MOS 2629862.1. Metadata was read from user-supplied copies. Version 58.0 identifies the document revision, not the OPERA release. Obtain the applicable authorised copy before using exact settings or procedures.
+[Portugal — Oracle Hospitality OPERA Cloud Fiscal Reference Guide](https://iccp.custhelp.com/app/answers/answer_view/a_id/1002413): **DOC2114, document version 58.0, published 13 November 2026**, legacy MOS 2629862.1. The source's internal revision history labels the same dated update **1.42**. Metadata was read from user-supplied copies. Version 58.0 identifies the document revision, not the OPERA release. Obtain the applicable authorised copy before using exact settings or procedures.
 
 The source covers OPERA Cloud, OPERA Fiscal Integration Solution and Reporting and Analytics. The previously recorded Localization Center link ending in 1015409 is a navigation/reference destination; 1002413 is the supplied Portugal guide itself.
 
