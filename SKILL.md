@@ -40,6 +40,7 @@ software that connects to or operates a hotel system.
 
 | Question area | Read |
 |---|---|
+| Portugal fiscal guide DOC2114, document v58: provenance, review boundaries and acceptance checks | `references/portugal-fiscal.md` |
 | Product architecture, environments, OAuth, request headers, client management | `references/architecture-and-auth.md` |
 | REST API domains, modules, and operation patterns | `references/api-modules.md` |
 | Async APIs, Business Events, subscriptions, and streaming | `references/async-streaming-events.md` |

@@ -42,10 +42,11 @@ specification.
 Evidence labels used here: **Documented** (an Oracle or authority source that was read, linked),
 **Recorded** (taken from a secondary source or the author's reference library and not confirmed
 against a primary source), **Inference** (reasoning, not a source). Nothing below replaces the
-authority's current text or Oracle's country guide for the deployed release. Oracle's country Fiscal
-Reference Guides sit behind a My Oracle Support login and were not read for this section.
+authority's current text or Oracle's country guide for the deployed release. Country-guide access and review status vary by country. Portugal DOC2114 v58 was supplied and reviewed on 2026-12-04; read [Portugal source reference](portugal-fiscal.md). Do not extend that review to other countries.
 
 ### Portugal
+
+Read [Portugal — DOC2114 v58](portugal-fiscal.md) first for source provenance and known contradictions. Distinguish the document revision from the installed PMS release. This addition does not validate current tax law or tenant configuration.
 
 - **Documented (26.4):** the Advanced Packages OPERA Control is no longer displayed for Portuguese
   properties, because Advanced Packages functionality is not compatible with the `PT_SAFT_104`
