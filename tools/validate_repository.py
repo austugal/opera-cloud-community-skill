@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 TEXT_SUFFIXES = {".md", ".py", ".yml", ".yaml", ".toml", ".json", ".txt"}
 IGNORED_DIRECTORIES = {".git", ".venv", "__pycache__"}
 LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(\s*(<[^>]+>|[^)\s]+)(?:\s+[^)]*)?\)")
-ROUTE_PATTERN = re.compile(r"`((?:references|subskills)/[^`\s]+)`")
+ROUTE_PATTERN = re.compile(r"`((?:docs|references|subskills)/[^`\s]+)`")
 SECRET_PATTERNS = (
     ("private-key", re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----")),
     ("aws-access-key-id", re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b")),

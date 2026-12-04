@@ -18,3 +18,7 @@ secrets*
 # Local scratch
 /tmp/
 *.log
+
+# Python validation artifacts
+__pycache__/
+*.pyc

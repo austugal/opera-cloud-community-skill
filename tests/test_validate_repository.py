@@ -54,6 +54,11 @@ class RepositoryValidatorTests(unittest.TestCase):
         self.assertTrue(any("not routed: references/guide.md" in error for error in errors))
         self.assertTrue(any("does not exist: references/missing.md" in error for error in errors))
 
+    def test_missing_routed_oxi_guide_fails_validation(self):
+        (self.root / "SKILL.md").write_text("`docs/oxi-xml-samples.md`", encoding="utf-8")
+        errors = validate_routes(self.root)
+        self.assertTrue(any("routed file does not exist: docs/oxi-xml-samples.md" in e for e in errors))
+
     def test_relative_markdown_links_check_local_targets_only(self):
         (self.root / "docs").mkdir()
         (self.root / "docs" / "target.md").write_text("target", encoding="utf-8")

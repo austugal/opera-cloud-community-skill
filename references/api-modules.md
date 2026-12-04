@@ -17,7 +17,7 @@ tenant's OHIP documentation and the deployed release before implementation.
 | RSV | Reservations |
 | CRM | Profiles / customer relationship (guests, companies, travel agents, sources, contacts) |
 | CSH | Cashiering / folios / postings |
-| FOF | Front office finance |
+| FOF | Front Desk Operations, including check-in |
 | HSK | Housekeeping |
 | RTP | Rate plans and rate management |
 | INV | Inventory and availability |
@@ -26,7 +26,7 @@ tenant's OHIP documentation and the deployed release before implementation.
 | Exports | Operational exports (module/API availability is release-specific) |
 | ENTCFG | Enterprise configuration |
 | Property configuration | Property-level configuration |
-| INT / INTCFG | Interfaces and interface configuration |
+| INT / INTCFG | Integration Processor (Business Events) / Integration Configuration |
 | Distribution (ARI, ResNotif) | Channel availability, rates, restrictions, reservation notification |
 | Reporting / analytics | Report and data retrieval |
 
@@ -42,7 +42,6 @@ Core capabilities:
 - Retrieve a single reservation by its identifier.
 - Create, modify, and cancel reservations.
 - Manage attached items: packages, fixed charges, traces, alerts, accompanying guests, routing.
-- Check-in and check-out actions where exposed through the API.
 
 Typical patterns:
 - Search and detail operations can return different projections; check the response schemas and
@@ -70,7 +69,7 @@ Capabilities:
 - Post charges and payments to a folio window.
 - Retrieve folio and transaction detail.
 - Adjust, transfer, and void postings subject to cashiering privileges and OPERA Controls.
-- Settlement and folio generation.
+- Settlement and folio generation. Oracle’s [Cashiering contract](https://github.com/oracle/hospitality-api-docs/blob/4bd129b455bc5e3ab0f900ac47983611e58659b4/rest-api-specs/property/v1/csh.json) lists `postCheckOut` in version 26.3.0.0.
 
 Concepts:
 - A reservation folio has multiple windows; routing and transfers move charges between them.
@@ -122,11 +121,9 @@ Concepts:
 - Verify the configured cut-off and release behavior for the block before relying on unsold rooms
   returning to general inventory.
 
-## Front office finance (FOF)
+## Front desk operations (FOF)
 
-Capabilities:
-- Operational finance actions tied to the front desk: balances, deposits, and related postings,
-  depending on what the release exposes.
+Oracle’s [Front Desk Operations contract](https://github.com/oracle/hospitality-api-docs/blob/4bd129b455bc5e3ab0f900ac47983611e58659b4/rest-api-specs/property/v1/fof.json) lists `postCheckIn` and `postAdvanceCheckIn` in version 26.3.0.0. For a reservation journey that spans booking, arrival and departure, verify the RSV, FOF and CSH contracts separately for the deployed release.
 
 ## Event management / sales and catering (EVM)
 
@@ -145,8 +142,8 @@ Capabilities:
 ## Interfaces (INT / INTCFG)
 
 Capabilities:
-- Configure and query interface definitions used by OPERA to talk to external systems (payment,
-  point of sale, door locks, and others).
+- Oracle’s [Integration Processor contract](https://github.com/oracle/hospitality-api-docs/blob/4bd129b455bc5e3ab0f900ac47983611e58659b4/rest-api-specs/property/v1/int.json) lists `getBusinessEvents` and `getBusinessEventsByExternalSystem` in version 26.3.0.0.
+- The separate [Integration Configuration contract](https://github.com/oracle/hospitality-api-docs/blob/4bd129b455bc5e3ab0f900ac47983611e58659b4/rest-api-specs/property/v1/intcfg.json) includes `getConfiguredExternalDevices` and `getDeliveryMethods` in that release.
 - See `interfaces-ifc8.md` for IFC8 and OXI concepts.
 
 ## General API conventions
